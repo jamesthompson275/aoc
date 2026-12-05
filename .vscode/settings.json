@@ -1,0 +1,29 @@
+{
+    // Use the repo's venv by default (also used on a fresh clone once .venv exists)
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+
+    // ▶ Run button: cd into the file's folder first, same as `cd 2026; python .\D04.py`
+    "python.terminal.executeInFileDir": true,
+
+    // Pylance type checking: "off" (Pylance default) | "basic" | "standard" | "strict"
+    "python.analysis.typeCheckingMode": "standard",
+
+    // Python files: format with Black on save, and sort imports with isort
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+
+    // Make isort's import layout match Black's formatting
+    "isort.args": ["--profile", "black"],
+
+    // TS-style grey inline type hints
+    "python.analysis.inlayHints.variableTypes": true,
+    "python.analysis.inlayHints.functionReturnTypes": true,
+
+    // Hide Python's compiled-bytecode folders from the Explorer
+    "files.exclude": { "**/__pycache__": true }
+}

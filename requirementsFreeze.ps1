@@ -1,0 +1,1 @@
+& "$PSScriptRoot\.venv\Scripts\python.exe" -m pip list --not-required --exclude pip --format=freeze | ForEach-Object { ($_ -split '==')[0] } | Set-Content "$PSScriptRoot\requirements.txt"

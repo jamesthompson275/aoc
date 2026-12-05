@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "ms-python.python",               // also installs Pylance, Python Debugger, Python Environments
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-python.vscode-python-envs",
+        "ms-python.black-formatter",
+        "ms-python.isort"
+    ]
+}
